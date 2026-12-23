@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap">
     <title>YouTube Transcript Generator</title>
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
@@ -47,6 +48,65 @@
         .footer {
             margin-top: auto;
             padding: 20px 0;
+        }
+		.mtt {
+			margin-top: 32px !important;
+			display: flex;
+			align-items: center;
+			gap: 22px;
+			max-width: 576px;
+			margin: 0 auto;
+			padding: 22px 26px;
+			box-sizing: border-box;
+			border-radius: 12px;
+			background: radial-gradient(circle at 88% 10%, #13a08f 0, transparent 55%), linear-gradient(120deg, #0b8478 0%, #076a60 100%);
+			color: #fff;
+			text-align: left;
+			text-decoration: none;
+			font-family: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+			transition: transform .15s ease, box-shadow .15s ease;
+		}
+		.mtt:hover {
+			transform: translateY(-2px);
+			box-shadow: 0 6px 18px rgba(11, 132, 120, .3);
+		}
+		.mtt svg {
+			flex: none;
+			width: 78px;
+			height: 78px;
+			border-radius: 50%;
+			box-shadow: 0 0 0 4px #fff, 0 6px 18px rgba(0, 0, 0, .25);
+		}
+		.mtt-title {
+			display: block;
+			margin: 0 0 4px;
+			font-size: 22px;
+			font-weight: 700;
+			line-height: 1.2;
+		}
+		.mtt-sub {
+			display: block;
+			margin: 0 0 12px;
+			font-size: 13px;
+			font-weight: 500;
+			opacity: .92;
+		}
+		.mtt-btn {
+			display: inline-block;
+			padding: 7px 16px;
+			border-radius: 20px;
+			background: #ff7a59;
+			font-size: 14px;
+			font-weight: 700;
+			box-shadow: 0 4px 10px rgba(0, 0, 0, .18);
+		}
+		@media (max-width: 480px) {
+			.mtt { gap: 14px; padding: 16px; }
+			.mtt svg { width: 56px; height: 56px; }
+			.mtt-title { font-size: 17px; }
+			.mtt-sub { font-size: 12px; margin-bottom: 10px; }
+			.mtt-btn { font-size: 13px; padding: 6px 13px; }
+		}
  </style>
 </head>
 <body>
@@ -70,6 +130,15 @@
         </div>
 
        
+        <a class="mtt" href="https://meetingtotext.com/?utm_source=extension_welcome&amp;utm_medium=banner&amp;utm_campaign=youtube-transcript-generator-20k" target="_blank" rel="noopener">
+        	<svg viewBox="0 0 512 512" aria-hidden="true"><circle cx="256" cy="256" r="256" fill="#0b8478"/><rect x="118" y="196" width="40" height="120" rx="20" fill="#fff"/><rect x="186" y="136" width="40" height="240" rx="20" fill="#fff"/><rect x="256" y="216" width="160" height="36" rx="18" fill="#fff"/><rect x="256" y="286" width="98" height="36" rx="18" fill="#ff7a59"/></svg>
+        	<span>
+        		<span class="mtt-title">Turn any meeting recording<br>into text - free</span>
+        		<span class="mtt-sub">Zoom, Google Meet, Teams. TXT, SRT or VTT in minutes</span>
+        		<span class="mtt-btn">Try Meeting to Text &rarr;</span>
+        	</span>
+        </a>
+
         <div class="footer">
             <p>&copy; 2025 YouTube Transcript Generator</p>
         </div>
